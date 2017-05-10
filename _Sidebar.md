@@ -6,3 +6,4 @@
 1. [Backend](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Backend)
     1. [Report Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Report-Package)
     2. [User Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/User-Package)
+    3. [Route Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Route-Package)
