@@ -12,4 +12,4 @@
 4. Choose the type of your report. 
 5. Provide a short message about the report.
 6. If you are finished, then post your report to the community!
-7. Cancel the process and return to the Marks & Routes screen.
+7. Cancel the process and return to the [Marks & Routes](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Marks-&-Routes) screen.
