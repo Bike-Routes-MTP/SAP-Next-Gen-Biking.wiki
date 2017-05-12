@@ -22,6 +22,24 @@ HTTP body with JSON Body:
 
 ### Read an user
 
+HTTP body with JSON Body:
+
+    {
+	    "email": "john.doe@yakes.com"
+    }
+
 
 ### Update an user
+
+HTTP body with JSON Body:
+
+    {
+	    "email": "john.doe@yakes.com",
+	    "password": "password",
+	    "firstname": "John",
+	    "lastname": "Doe",
+	    "allowShare": "false",
+	    "wheelsize": 28,
+	    "weight": 73
+    }
 
