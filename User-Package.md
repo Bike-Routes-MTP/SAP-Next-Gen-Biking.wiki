@@ -10,8 +10,8 @@ A POST request
     {
 	    "email": "john.doe@yakes.com",
 	    "password": "password",
-	    "firstname": "Bartosz",
-	    "lastname": "Wilkusz",
+	    "firstname": "John",
+	    "lastname": "Doe",
 	    "allowShare": "true",
 	    "wheelsize": 28,
 	    "weight": 73
