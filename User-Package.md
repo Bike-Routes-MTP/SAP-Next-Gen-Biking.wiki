@@ -5,7 +5,9 @@ The **user package** consists of 3 scripts:
 
 
 ### Create an user
-A POST request
+Input POST request:
+
+HTTP body with JSON Body:
 
     {
 	    "email": "john.doe@yakes.com",
@@ -16,6 +18,7 @@ A POST request
 	    "wheelsize": 28,
 	    "weight": 73
     }
+
 
 ### Read an user
 
