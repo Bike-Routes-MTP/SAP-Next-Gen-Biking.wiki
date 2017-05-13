@@ -54,16 +54,8 @@ If successful: HTTP Status _200 OK_ with body
 
 Errors:
 
-Wrong URL parameters: HTTP Status _400 Bad Request_ with body 
-
-
-    {
-	    "code": 400,
-	    "message": "Invalid url parameter."
-    }
-
-
-Other errors: HTTP Status _400 Bad Request_ with specific error message 
+* Wrong URL parameters: HTTP Status _400 Bad Request_ with body `{"code": 400, "message": "Invalid url parameter."}`
+* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User xxx@xxx.com not found."}`
 
 ### Update an user
 
