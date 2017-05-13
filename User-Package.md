@@ -26,6 +26,14 @@ Email and password are required, other attributes are optional. The password was
 
 **Returns:**
 
+If successful: HTTP Status _200 OK_ with body message "User _email_ successfully created on Hana."
+
+Errors:
+
+* Empty Body: HTTP Status _400 Bad Request_ with body message "No JSON data in the body!"
+* Invalid JSON: HTTP Status _400 Bad Request_ with body message "Invalid JSON"
+* User exists: HTTP Status _400 Bad Request_ with body message "User _email_ already exists"
+
 ### Read an user
 
 URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs
