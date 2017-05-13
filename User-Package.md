@@ -6,9 +6,11 @@ The **user package** consists of 3 scripts:
 
 ### Create an user
 
+**Description:**
+
 URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
 
-**Input:**
+Body
 
 HTTP-POST-Request with JSON Body:
 
@@ -36,6 +38,8 @@ Errors:
 
 ### Read an user
 
+**Description:**
+
 URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=john.doe@sap.com
 
 **Returns:**
@@ -58,6 +62,8 @@ Errors:
 * User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User john.doe@sap.com not found."}`
 
 ### Update an user
+
+**Description:**
 
 HTTP body with JSON Body:
 
