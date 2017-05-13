@@ -54,15 +54,16 @@ If successful: HTTP Status _200 OK_ with body
 
 Errors:
 
-* Wrong URL parameters: HTTP Status _400 Bad Request_ with body 
+Wrong URL parameters: HTTP Status _400 Bad Request_ with body 
+
 
     {
-	    "code":400,
-	    "message":"Invalid url parameter."
+	    "code": 400,
+	    "message": "Invalid url parameter."
     }
 
 
-* Other errors: HTTP Status _400 Bad Request_ with specific error message 
+Other errors: HTTP Status _400 Bad Request_ with specific error message 
 
 ### Update an user
 
