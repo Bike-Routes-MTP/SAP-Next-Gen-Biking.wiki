@@ -1,12 +1,12 @@
 The **user package** consists of 3 scripts:
 * **Create** an user
-* **Read** and user
+* **Read** an user
 * **Update** an user
 
 
 ### Create an user
 
-**Description:** Email and password are required, other attributes are optional. The password was already hashed in the app and is only stored in the database.
+**Description:** Is called every time a new user register for the app. Thus, email and password are required, other attributes are optional. The password was already hashed in the app and is only stored in the database. When the user creates his profile, the _updateUser_ script is called.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
 
@@ -36,7 +36,7 @@ Errors:
 
 ### Read an user
 
-**Description:** Parameters
+**Description:** Reads a specific user with the help of the email address. The address is set as a parameter in the url.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=john.doe@sap.com
 
@@ -63,7 +63,7 @@ Errors:
 
 ### Update an user
 
-**Description:**
+**Description:** Updates a specific user. If the password hasn't changed, the value for password is empty.
 
 **HTTP method:** PUT
 
