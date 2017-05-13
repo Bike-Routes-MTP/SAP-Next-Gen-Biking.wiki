@@ -8,7 +8,8 @@ The **user package** consists of 3 scripts:
 
 URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
 
-Input:
+**Input:**
+
 HTTP-POST-Request with JSON Body:
 
     {
@@ -23,13 +24,13 @@ HTTP-POST-Request with JSON Body:
 
 Email and password are required, other attributes are optional. The password was already hashed in the app and is only stored in the database.
 
-Returns:
+**Returns:**
 
 ### Read an user
 
 URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs
 
-Input:
+**Input:**
 
 HTTP-POST-Request with JSON Body:
 
@@ -37,7 +38,7 @@ HTTP-POST-Request with JSON Body:
 	    "email": "john.doe@yakes.com"
     }
 
-Returns:
+**Returns:**
 
 
 ### Update an user
