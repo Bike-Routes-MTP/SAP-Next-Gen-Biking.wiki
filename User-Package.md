@@ -13,7 +13,7 @@ URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
 HTTP-POST-Request with JSON Body:
 
     {
-	    "email": "john.doe@yakes.com",
+	    "email": "john.doe@sap.com",
 	    "password": "password",
 	    "firstname": "John",
 	    "lastname": "Doe",
@@ -36,18 +36,28 @@ Errors:
 
 ### Read an user
 
-URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs
-
-**Input:**
-
-HTTP-POST-Request with JSON Body:
-
-    {
-	    "email": "john.doe@yakes.com"
-    }
+URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=xxx@xxx.com
 
 **Returns:**
 
+If successful: HTTP Status _200 OK_ with body
+
+    {
+	    "email": "john.doe@sap.com",
+	    "password": "password",
+	    "firstname": "John",
+	    "lastname": "Doe",
+	    "allowShare": "true",
+	    "wheelsize": 28,
+	    "weight": 73
+    }
+
+If an user doesn't exist, the array is empty.
+
+Errors:
+
+* Wrong Prameters: HTTP Status _400 Bad Request_ with body message "Wrong parameter."
+* Other errors: HTTP Status _400 Bad Request_ with specific error message 
 
 ### Update an user
 
