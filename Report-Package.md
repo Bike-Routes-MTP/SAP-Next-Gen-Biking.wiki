@@ -1,7 +1,6 @@
 The **report package** consists of 2 scripts:
-* **Create** an user
-* **Query** and user
-
+* **Create** an report
+* **Query** reports
 
 
 ### Create a report
@@ -29,13 +28,15 @@ Errors:
 * Miscellaneous: HTTP Status _400 Bad Request_ with body `{"code":xxx,"message":"xxxx"}`
 
 
-### Query a report
+### Query reports
 
 URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/report/queryReport.xsjs
 
 HTTP method: _GET_
 
 **Returns:**
+
+Successful: HTTP Status _200 OK_ with body
 
     {
       "records": [
@@ -58,12 +59,8 @@ HTTP method: _GET_
       ]
     }
 
-Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User john.doe@sap.com successfully created on Hana."}`
+Errors: 
 
-Errors:
-
-* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
-* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
-* User exists: HTTP Status _400 Bad Request_ with body `{"code":409,"message":"User john.doe@sap.com already exists."}`
+* Miscellaneous: HTTP Status _400 Bad Request_ with body `{"code":xxx,"message":"xxxx"}`
 
 
