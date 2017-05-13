@@ -77,4 +77,4 @@ Errors:
 
 * Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
 * Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
-* User exists: HTTP Status _400 Bad Request_ with body `{"code":409,"message":"User xxx@xx.xx already exists."}`
+* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User john.doe@sap.com not found."}`
