@@ -11,14 +11,22 @@ URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/report/createReport.xsjs
 HTTP method: _POST_
 
     {
-	    "type": "Construction work",
-	    "description": "Thats an description",
+	    "type": "Warning",
+	    "description": "Short description",
 	    "timestamp": 1492173458968,
 	    "latitude": 49.294847580650163,
 	    "longitude": 8.4039543662298506
     }
 
-HTTP body with JSON Body:
+**Returns:**
+
+Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"Report successfully saved on Hana."}`
+
+Errors:
+
+* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
+* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
+* Miscellaneous: HTTP Status _400 Bad Request_ with body `{"code":xxx,"message":"xxxx"}`
 
 
 ### Query a report
