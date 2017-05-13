@@ -6,13 +6,13 @@ The **user package** consists of 3 scripts:
 
 ### Create an user
 
-**Description:**
+**Description:** Email and password are required, other attributes are optional. The password was already hashed in the app and is only stored in the database.
 
-URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
 
-Body
+**HTTP method:** Post
 
-HTTP-POST-Request with JSON Body:
+**Body content:**
 
     {
 	    "email": "john.doe@sap.com",
@@ -23,8 +23,6 @@ HTTP-POST-Request with JSON Body:
 	    "wheelsize": 28,
 	    "weight": 73
     }
-
-Email and password are required, other attributes are optional. The password was already hashed in the app and is only stored in the database.
 
 **Returns:**
 
@@ -38,9 +36,11 @@ Errors:
 
 ### Read an user
 
-**Description:**
+**Description:** Parameters
 
-URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=john.doe@sap.com
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=john.doe@sap.com
+
+**HTTP method:** GET
 
 **Returns:**
 
@@ -65,7 +65,9 @@ Errors:
 
 **Description:**
 
-HTTP body with JSON Body:
+**HTTP method:** PUT
+
+**Body content:**
 
     {
 	    "email": "john.doe@sap.com",
