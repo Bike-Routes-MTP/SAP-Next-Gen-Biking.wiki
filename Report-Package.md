@@ -9,7 +9,7 @@ The **report package** consists of 2 scripts:
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/report/createReport.xsjs
 
-**HTTP method:** _POST_
+**HTTP method:** POST
 
 **Body content:**
 
@@ -38,7 +38,7 @@ Errors:
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/report/queryReport.xsjs
 
-**HTTP method:** _GET_
+**HTTP method:** GET
 
 **Returns:**
 
