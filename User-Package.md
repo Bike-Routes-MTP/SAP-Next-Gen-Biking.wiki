@@ -30,9 +30,9 @@ Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User xxx@yxx.
 
 Errors:
 
-* Empty Body: HTTP Status _400 Bad Request_ with body message "No JSON data in the body!"
-* Invalid JSON: HTTP Status _400 Bad Request_ with body message "Invalid JSON"
-* User exists: HTTP Status _400 Bad Request_ with body message "User _email_ already exists"
+* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
+* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
+* User exists: HTTP Status _400 Bad Request_ with body `{"code":409,"message":"User xxx@xx.xx already exists."}`
 
 ### Read an user
 
