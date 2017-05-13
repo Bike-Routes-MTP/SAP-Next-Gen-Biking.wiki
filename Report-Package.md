@@ -5,15 +5,13 @@ The **report package** consists of 2 scripts:
 
 ### Create a report
 
-**Description:**
+**Description:** The app sends a report to the backend for storing it in the HANA database.
 
-The app sends a report to the backend for storing it in the HANA database.
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/report/createReport.xsjs
 
-URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/report/createReport.xsjs
+**HTTP method:** _POST_
 
-HTTP method: _POST_
-
-Body content:
+**Body content:**
 
     {
 	    "type": "Warning",
@@ -36,9 +34,11 @@ Errors:
 
 ### Query reports
 
-URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/report/queryReport.xsjs
+**Description:** Query the database for all reports and send it back to the app.
 
-HTTP method: _GET_
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/report/queryReport.xsjs
+
+**HTTP method:** _GET_
 
 **Returns:**
 
