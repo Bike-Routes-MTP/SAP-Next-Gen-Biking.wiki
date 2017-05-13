@@ -26,7 +26,7 @@ Email and password are required, other attributes are optional. The password was
 
 **Returns:**
 
-If successful: HTTP Status _200 OK_ with body message "User _email_ successfully created on Hana."
+Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User xxx@yxx.xx successfully created on Hana."}`
 
 Errors:
 
@@ -36,7 +36,7 @@ Errors:
 
 ### Read an user
 
-URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=xxx@xxx.com
+URL: https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=xxx@xx.com
 
 **Returns:**
 
@@ -55,7 +55,7 @@ If successful: HTTP Status _200 OK_ with body
 Errors:
 
 * Wrong URL parameters: HTTP Status _400 Bad Request_ with body `{"code": 400, "message": "Invalid url parameter."}`
-* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User xxx@xxx.com not found."}`
+* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User xxx@xxx.xx not found."}`
 
 ### Update an user
 
