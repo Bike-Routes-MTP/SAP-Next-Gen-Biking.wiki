@@ -1,6 +1,6 @@
 ## Screen Layout:
 ![create profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/wiki-images/03-Create-Profile.png?raw=true)
-![edit profile]()
+![edit profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/wiki-images/12-Profile.jpg?raw=true)
 
 ## Procedure and elements:
 ### Creating and editing a profile works principally ecually (see below for differences)
