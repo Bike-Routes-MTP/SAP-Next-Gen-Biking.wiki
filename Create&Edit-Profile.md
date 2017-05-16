@@ -13,4 +13,5 @@ _Notice: Don't wonder why we ask for your wheel size - we need it to calculate y
 * Selecting your profile picture:
 
 	in Creating Profile page: simply click on the grey bar behind "select userpic"
+
 	in Editing Profile page: simply click on your current profile picture within the circle :)
