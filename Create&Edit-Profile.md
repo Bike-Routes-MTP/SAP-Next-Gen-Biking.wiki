@@ -6,6 +6,7 @@
 2. select a userpic by touching the grey bar behind "select userpic"
 3. save everything by selecting "done"
 4. click the back-arrow to get back to the previous screen
+
 _Notice: Don't wonder why we ask for your wheel size - we need it to calculate your wheel rotations :-)_
 
 ### Differences
