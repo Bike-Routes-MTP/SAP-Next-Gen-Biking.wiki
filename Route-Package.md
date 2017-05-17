@@ -94,4 +94,8 @@ Successful: HTTP Status _200 OK_ with body
        ]
     }
 
+Errors:
 
+* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
+* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
+* Miscellaneous: HTTP Status _400 Bad Request_ with body `{"code":xxx,"message":"xxxx"}`
