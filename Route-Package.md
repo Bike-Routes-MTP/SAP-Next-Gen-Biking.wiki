@@ -57,6 +57,8 @@ The **report package** consists of 2 scripts:
 
 **Returns:**
 
+Successful: HTTP Status _200 OK_ with body
+
     {
        "records":[
           {
