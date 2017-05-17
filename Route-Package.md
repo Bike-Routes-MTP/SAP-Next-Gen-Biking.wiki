@@ -38,12 +38,58 @@ The **report package** consists of 2 scripts:
 
 **Description:** Query the database for all routes corresponding to the received _route keys_ from the request.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/importData/queryRoutes.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/routes/queryRoutes.xsjs
 
 **HTTP method:** POST
 
+**Body content:**
+
+    {
+       "routeIds":[
+          {
+             "id":100
+          },
+         {
+             "id":101
+          }
+       ]
+    }
+
 **Returns:**
 
-
+    {
+       "records":[
+          {
+             "id":100,
+             "latitude":"49.29484758065016",
+             "longitude":"8.40395436622985",
+             "timestamp":"2017-04-14T10:37:38.968Z"
+          },
+          {
+             "id":100,
+             "latitude":"49.29484758065016",
+             "longitude":"8.40395436622985",
+             "timestamp":"2017-04-14T10:37:38.978Z"
+          },
+          {
+             "id":101,
+             "latitude":"37.785834",
+             "longitude":"-122.406417",
+             "timestamp":"2017-04-25T14:07:11.194Z"
+          },
+          {
+             "id":101,
+             "latitude":"37.785834",
+             "longitude":"-122.406417",
+             "timestamp":"2017-04-25T14:07:13.493Z"
+          },
+          {
+             "id":101,
+             "latitude":"37.785834",
+             "longitude":"-122.406417",
+             "timestamp":"2017-04-25T14:07:14.203Z"
+          }
+       ]
+    }
 
 
