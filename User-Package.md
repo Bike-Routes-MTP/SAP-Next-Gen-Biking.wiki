@@ -65,6 +65,8 @@ Errors:
 
 **Description:** Updates a specific user. If the password hasn't changed, the value for password is empty.
 
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/updateUser.xsjs
+
 **HTTP method:** PUT
 
 **Body content:**
