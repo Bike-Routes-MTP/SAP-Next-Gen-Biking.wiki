@@ -2,6 +2,7 @@ The **user package** consists of 3 scripts:
 * **Create** an user
 * **Read** an user
 * **Update** an user
+* **Verify** an user
 
 
 ### Create an user
@@ -87,3 +88,26 @@ Errors:
 * Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
 * Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
 * User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User john.doe@sap.com not found."}`
+
+### Verify an user
+
+**Description:** Verifies if the incoming email and password matches an existing user.
+
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/verifyUser.xsjs
+
+**HTTP method:** POST
+
+**Body content:**
+    
+    {
+	    "email": "john.doe@sap.com",
+	    "password": "password"
+    }
+
+Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User verified."}`
+
+Errors:
+
+* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
+* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
+* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User not found."}`
