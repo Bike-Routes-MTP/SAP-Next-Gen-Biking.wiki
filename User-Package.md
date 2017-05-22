@@ -48,7 +48,6 @@ Successful: HTTP Status _200 OK_ with body
 
     {
 	    "email": "john.doe@sap.com",
-	    "password": "password",
 	    "firstname": "John",
 	    "lastname": "Doe",
 	    "allowShare": "true",
