@@ -59,43 +59,34 @@ The **report package** consists of 2 scripts:
 
 Successful: HTTP Status _200 OK_ with body
 
-    {
-       "records":[
-          {
-             "id":100,
-             "latitude":"49.29484758065016",
-             "longitude":"8.40395436622985",
-             "timestamp":"2017-04-14T10:37:38.968Z"
-          },
-          {
-             "id":100,
-             "latitude":"49.29484758065016",
-             "longitude":"8.40395436622985",
-             "timestamp":"2017-04-14T10:37:38.978Z"
-          },
-          {
-             "id":101,
-             "latitude":"37.785834",
-             "longitude":"-122.406417",
-             "timestamp":"2017-04-25T14:07:11.194Z"
-          },
-          {
-             "id":101,
-             "latitude":"37.785834",
-             "longitude":"-122.406417",
-             "timestamp":"2017-04-25T14:07:13.493Z"
-          },
-          {
-             "id":101,
-             "latitude":"37.785834",
-             "longitude":"-122.406417",
-             "timestamp":"2017-04-25T14:07:14.203Z"
-          }
-       ]
+     {
+	"100": [{
+		"latitude": "49.29484758065016",
+		"longitude": "8.40395436622985",
+		"timestamp": "2017-04-14T10:37:38.968Z"
+	}, {
+		"latitude": "49.29484758065016",
+		"longitude": "8.40395436622985",
+		"timestamp": "2017-04-14T10:37:38.978Z"
+	}],
+	"101": [{
+		"latitude": "37.785834",
+		"longitude": "-122.406417",
+		"timestamp": "2017-04-25T14:07:11.194Z"
+	}, {
+		"latitude": "37.785834",
+		"longitude": "-122.406417",
+		"timestamp": "2017-04-25T14:07:13.493Z"
+	}, {
+		"latitude": "37.785834",
+		"longitude": "-122.406417",
+		"timestamp": "2017-04-25T14:07:14.203Z"
+	}]
     }
 
-Errors:
+Errors: 
 
 * Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
 * Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
+* Routes not found: HTTP Status _400 Bad Request_ with body `{"code":404,"message":"Routes not found."}`
 * Miscellaneous: HTTP Status _400 Bad Request_ with body `{"code":xxx,"message":"xxxx"}`
