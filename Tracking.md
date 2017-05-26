@@ -1,6 +1,8 @@
 # Feature: Start/Pause tracking
 
 **Screen layout:**
+![](SAP-Next-Gen-Biking/Pause Tracking Screen.jpg)
+![](SAP-Next-Gen-Biking/Start Tracking Screen.jpg)
 
 
 
@@ -20,6 +22,7 @@
 **Screen layout:**
 
 ![Stop/Save tracking](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/wiki-images/Stop_Save_Tracking.jpg)
+
 
 ## Procedure and elements
 1. Pressing these button, the tracking finally stops.
