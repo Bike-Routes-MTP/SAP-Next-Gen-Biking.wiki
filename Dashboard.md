@@ -1,8 +1,11 @@
-Screen Layout:![](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/wiki-images/Dashboard%20Screen.png)
+Screen Layout:
 
 
 
 
+
+
+![](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/wiki-images/Dashboard%20Screen.png)
 
 
 
