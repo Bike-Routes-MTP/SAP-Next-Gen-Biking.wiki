@@ -9,3 +9,7 @@ The **helper package** consists of the following scripts:
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/helper/getToken.xsjs
 
 **HTTP method:** GET
+
+**Returns:**
+
+Successful: HTTP Status _200 OK_ without body
