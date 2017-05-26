@@ -2,7 +2,7 @@
 
 **Screen layout:**
 
-
+![Stop/Save tracking](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/wiki-images/Stop_Save_Tracking.jpg)
 
 ## Procedure and elements
 1. The map where an user can search for the right location
