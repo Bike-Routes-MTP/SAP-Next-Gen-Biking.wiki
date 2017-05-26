@@ -1,6 +1,9 @@
 # Feature: Start/Pause tracking
 
 **Screen layout:**
+
+
+
 ![Start/Pause Tracking](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/wiki-images/Start:Pause%20Tracking..png)
 
 
