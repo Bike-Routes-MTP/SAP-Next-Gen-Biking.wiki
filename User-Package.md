@@ -111,3 +111,4 @@ Errors:
 * Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
 * Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
 * User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User not found."}`
+* Internal Server Error: HTTP Status 500 Internal Server Error with body {"code":500,"message":"Internal Server Error."}
