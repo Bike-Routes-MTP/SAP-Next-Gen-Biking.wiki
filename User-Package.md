@@ -49,12 +49,16 @@ Errors:
 Successful: HTTP Status _200 OK_ with body
 
     {
-	    "email": "john.doe@sap.com",
-	    "firstname": "John",
-	    "lastname": "Doe",
-	    "allowShare": "true",
-	    "wheelsize": 28,
-	    "weight": 73
+       "entity":[
+          {
+             "email":"john.doe@sap.com",
+             "firstname":"John",
+             "lastname":"Doe",
+             "allowShare":1,
+             "weight":73,
+             "wheelSize":28
+          }
+       ]
     }
 
 Errors:
