@@ -88,10 +88,10 @@ Errors:
 	    "allowShare": "false",
 	    "wheelsize": 28,
 	    "weight": 73,
-            "burgersburned": 2.3,
-            "wheelrotation": 300,
-            "distancemade": 33.8,
-            "co2saved": 5
+        "burgersburned": 2.3,
+        "wheelrotation": 300,
+        "distancemade": 33.8,
+        "co2saved": 5
     }
 
 Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User john.doe@sap.com successfully updated."}`
