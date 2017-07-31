@@ -7,7 +7,7 @@ The **user package** consists of 3 scripts:
 
 ### Create an user
 
-**Description:** Is called every time a new user register for the app. Thus, email and password are required, other attributes are optional. The password was already hashed in the app and is only stored in the database. When the user creates his profile, the _updateUser_ script is called.
+**Description:** Is called every time a new user register for the app.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
 
@@ -31,14 +31,13 @@ The **user package** consists of 3 scripts:
 
 **Returns:**
 
-Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User john.doe@sap.com successfully created on Hana."}`
+Successful: HTTP Status _200 OK_ with body `{"code":201}`
 
 Errors:
 
-* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
-* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
-* User exists: HTTP Status _400 Bad Request_ with body `{"code":409,"message":"User john.doe@sap.com already exists."}`
-* Internal Server Error: HTTP Status 500 Internal Server Error with body `{"code":500,"message":"Internal Server Error."}`
+* Bad Request: HTTP Status _400 Bad Request_ with body `{"code":400}`
+* User exists: HTTP Status _409 Conflict_ with body `{"code":409}`
+* Internal Server Error: HTTP Status _500 Internal Server Error_ with body `{"code":500}`
 
 ### Read an user
 
