@@ -72,11 +72,11 @@ Errors:
 
 ### Update an user
 
-**Description:** Updates a specific user. If the password hasn't changed, the value for password is empty.
+**Description:** Updates a specific user.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/updateUser.xsjs
 
-**HTTP method:** PUT
+**HTTP method:** POST
 
 **Body content:**
 
@@ -94,14 +94,12 @@ Errors:
         "co2saved": 5
     }
 
-Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User john.doe@sap.com successfully updated."}`
+Successful: HTTP Status _200 OK_ with body `{"code":201}`
 
 Errors:
 
-* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
-* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
-* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User john.doe@sap.com not found."}`
-* Internal Server Error: HTTP Status 500 Internal Server Error with body `{"code":500,"message":"Internal Server Error."}`
+* Bad Request: HTTP Status _400 Bad Request_ with body `{"code":404}`
+* Internal Server Error: HTTP Status _500 Internal Server Error_ with body `{"code":500}`
 
 ### Verify an user
 
