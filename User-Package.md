@@ -70,8 +70,9 @@ Successful: HTTP Status _200 OK_ with body
 
 Errors:
 
-* Wrong URL parameters: HTTP Status _400 Bad Request_ with body `{"code": 400, "message": "Invalid url parameter."}`
-* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User john.doe@sap.com not found."}`
+* Wrong URL parameters: HTTP Status _400 Bad Request_ with body `{"code": 400}`
+* User not found: HTTP Status _404 Not Found_ with body `{"code":404}`
+* Internal Server Error: HTTP Status _500 Internal Server Error_ with body `{"code":500}`
 
 ### Update an user
 
