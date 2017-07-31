@@ -119,11 +119,10 @@ Errors:
 	    "password": "password"
     }
 
-Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User verified."}`
+Successful: HTTP Status _200 OK_ with body `{"code":201}`
 
 Errors:
 
-* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
-* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
-* User not found: HTTP Status _404 Not Found_ with body `{"code":404,"message":"User not found."}`
-* Internal Server Error: HTTP Status 500 Internal Server Error with body `{"code":500,"message":"Internal Server Error."}`
+* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400}`
+* User not found: HTTP Status _404 Not Found_ with body `{"code":404}`
+* Internal Server Error: HTTP Status 500 Internal Server Error with body `{"code":500}`
