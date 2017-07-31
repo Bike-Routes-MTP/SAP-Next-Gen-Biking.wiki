@@ -56,11 +56,11 @@ Successful: HTTP Status _200 OK_ with body
              "lastname":"Doe",
              "allowShare":1,
              "weight":73,
-             "wheelSize":28,
-             "burgersBurned": 2.3,
-             "wheelRotation": 300,
-             "distanceMade": 33.8,
-             "co2Saved": 5
+             "wheelsize":28,
+             "burgersburned": 2.3,
+             "wheelrotation": 300,
+             "distancemade": 33.8,
+             "co2saved": 5
           }
        ]
     }
