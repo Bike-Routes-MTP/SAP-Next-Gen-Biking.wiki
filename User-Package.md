@@ -22,7 +22,11 @@ The **user package** consists of 3 scripts:
 	    "lastname": "Doe",
 	    "allowShare": "true",
 	    "wheelsize": 28,
-	    "weight": 73
+	    "weight": 73,
+        "burgersburned": 2.3,
+        "wheelrotation": 300,
+        "distancemade": 33.8,
+        "co2saved": 5
     }
 
 **Returns:**
