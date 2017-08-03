@@ -9,7 +9,7 @@ The **user package** consists of 3 scripts:
 
 **Description:** Is called every time a new user register for the app.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/createUser.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/createUser.xsjs
 
 **HTTP method:** Post
 
@@ -31,19 +31,19 @@ The **user package** consists of 3 scripts:
 
 **Returns:**
 
-Successful: HTTP Status _200 OK_ with body `{"code":201}`
+Successful: HTTP Status _200 OK_
 
 Errors:
 
-* Bad Request: HTTP Status _400 Bad Request_ with body `{"code":400}`
-* User exists: HTTP Status _409 Conflict_ with body `{"code":409}`
-* Internal Server Error: HTTP Status _500 Internal Server Error_ with body `{"code":500}`
+* Bad Request: HTTP Status _400 Bad Request_
+* User exists: HTTP Status _409 Conflict_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Read an user
 
 **Description:** Reads a specific user with the help of the email address. The address is set as a parameter in the url.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/readUser.xsjs?email=john.doe@sap.com
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/readUser.xsjs?email=john.doe@sap.com
 
 **HTTP method:** GET
 
@@ -70,15 +70,15 @@ Successful: HTTP Status _200 OK_ with body
 
 Errors:
 
-* Wrong URL parameters: HTTP Status _400 Bad Request_ with body `{"code": 400}`
-* User not found: HTTP Status _404 Not Found_ with body `{"code":404}`
-* Internal Server Error: HTTP Status _500 Internal Server Error_ with body `{"code":500}`
+* Wrong URL parameters: HTTP Status _400 Bad Request_
+* User not found: HTTP Status _404 Not Found_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Update an user
 
 **Description:** Updates a specific user.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/updateUser.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/updateUser.xsjs
 
 **HTTP method:** POST
 
@@ -98,18 +98,18 @@ Errors:
         "co2saved": 5
     }
 
-Successful: HTTP Status _200 OK_ with body `{"code":201}`
+Successful: HTTP Status _200 OK_
 
 Errors:
 
-* Bad Request: HTTP Status _400 Bad Request_ with body `{"code":404}`
-* Internal Server Error: HTTP Status _500 Internal Server Error_ with body `{"code":500}`
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Verify an user
 
 **Description:** Verifies if the incoming email and password matches an existing user.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/user/verifyUser.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/verifyUser.xsjs
 
 **HTTP method:** POST
 
@@ -120,10 +120,10 @@ Errors:
 	    "password": "password"
     }
 
-Successful: HTTP Status _200 OK_ with body `{"code":201}`
+Successful: HTTP Status _200 OK_
 
 Errors:
 
-* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400}`
-* User not found: HTTP Status _404 Not Found_ with body `{"code":404}`
-* Internal Server Error: HTTP Status 500 Internal Server Error with body `{"code":500}`
+* Invalid JSON: HTTP Status _400 Bad Request_
+* User not found: HTTP Status _404 Not Found_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
