@@ -7,7 +7,7 @@ The **report package** consists of 2 scripts:
 
 **Description:** Save one or more routes in the database.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/importData/bringItToHana.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/saveRoute.xsjs
 
 **HTTP method:** POST
 
@@ -38,7 +38,7 @@ The **report package** consists of 2 scripts:
 
 **Description:** Query the database for all routes corresponding to the received _route keys_ from the request.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/routes/queryRoutes.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/queryRoutes.xsjs
 
 **HTTP method:** POST
 
@@ -82,7 +82,7 @@ Successful: HTTP Status _200 OK_ with body
 
 Errors: 
 
-* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
-* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
-* Routes not found: HTTP Status _400 Bad Request_ with body `{"code":404,"message":"Routes not found."}`
-* Miscellaneous: HTTP Status _400 Bad Request_ with body `{"code":xxx,"message":"xxxx"}`
+* Empty Body: HTTP Status _400 Bad Request_
+* Invalid JSON: HTTP Status _400 Bad Request_
+* Routes not found: HTTP Status _400 Bad Request_
+* Miscellaneous: HTTP Status _400 Bad Request_
