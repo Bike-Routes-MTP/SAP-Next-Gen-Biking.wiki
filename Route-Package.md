@@ -44,14 +44,10 @@ The **report package** consists of 2 scripts:
 
 **Body content:**
 
-    {
-       "routeIds":[
-          {
-             "id":100
-          },
-         {
-             "id":101
-          }
+    {  
+       "routeIds": [  
+          100,
+          101
        ]
     }
 
