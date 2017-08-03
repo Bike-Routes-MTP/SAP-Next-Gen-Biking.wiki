@@ -12,4 +12,4 @@ The **helper package** consists of the following scripts:
 
 **Returns:**
 
-Successful: HTTP Status _200 OK_ without body
+Successful: HTTP Status _200 OK_
