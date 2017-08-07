@@ -1,6 +1,5 @@
 The **group package** consists of 5 scripts:
 * **Create** a group
-* **Query** a group
 * **Get** a group
 * **Query** groups
 * **Delete** a group
