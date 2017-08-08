@@ -1,6 +1,6 @@
 The **group package** consists of 5 scripts:
 * **Create** a group
-* **Update** a group
+* **Update** group info
 * **Get** groups
 * **Add** friend to group
 * **Delete** a group
@@ -28,7 +28,7 @@ Errors:
 * User exists: HTTP Status _400 Bad Request_ with body `{"code":409,"message":"User john.doe@sap.com already exists."}`
 * Internal Server Error: HTTP Status 500 Internal Server Error with body `{"code":500,"message":"Internal Server Error."}`
 
-### Update a group
+### Update group info
 
 **Description:** 
 
