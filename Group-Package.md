@@ -3,6 +3,7 @@ The **group package** consists of 5 scripts:
 * **Update** group info
 * **Get** groups
 * **Add** friends to group
+* **Delete** an user from group
 * **Delete** a group
 
 
@@ -100,6 +101,27 @@ Errors:
           "john.doe@mustermail.de"
        ]
     }
+   
+**Returns:**
+
+Successful: HTTP Status _200 OK_
+
+Errors:
+
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
+
+### Delete an user from group
+
+**Description:** Given the groupId and userId as url parameters, the script deletes an user from the given group.
+
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/deleteUserFromGroup.xsjs?groupId=1&userID=john.doe@mustermail.de
+
+**HTTP method:** DELETE
+
+**Body content:**
+
+Empty.
    
 **Returns:**
 
