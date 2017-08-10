@@ -16,20 +16,20 @@ The **group package** consists of 5 scripts:
 
 **Body content:**
 
-{
-    "name": "Mannheim to Heidelberg",
-    "datum": 1492173499999,
-    "start_location": "Mannheim, N1",
-    "destination": "Heidelberg, Schloss",
-    "description": "We make a biking tour from Mannheim N1 to Heidelberger Castle.",
-    "owner": "max.mustermann@mustermail.de",
-    "private_group": 0,
-    "members": [  
-      "max.mustermann@mustermail.de"",
-      "john.doe@mustermail.de"
-   ]
-}
-   
+    {
+        "name": "Mannheim to Heidelberg",
+        "datum": 1492173499999,
+        "start_location": "Mannheim, N1",
+        "destination": "Heidelberg, Schloss",
+        "description": "We make a biking tour from Mannheim N1 to Heidelberger Castle.",
+        "owner": "max.mustermann@mustermail.de",
+        "private_group": 0,
+        "members": [  
+          "max.mustermann@mustermail.de"",
+          "john.doe@mustermail.de"
+       ]
+    }
+    
 **Returns:**
 
 Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User john.doe@sap.com successfully created on Hana."}`
