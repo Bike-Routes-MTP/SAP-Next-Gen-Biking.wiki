@@ -51,13 +51,13 @@ Errors:
 **Body content:**
 
      {
-        "group_id": 1,
+        "groupId": 1,
         "name": "Mannheim to Heidelberg",
         "datum": 1492173499999,
-        "start_location": "Mannheim, N1",
+        "startL_location": "Mannheim, N1",
         "destination": "Heidelberg, Schloss",
         "description": "Different description.",
-        "private_group": 0
+        "privateGroup": 0
     }
    
 **Returns:**
