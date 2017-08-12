@@ -84,9 +84,11 @@ Successful: HTTP Status _200 OK_
     {
         "groups": [
             {
-                 "members": [
+                "members": [
                     {
-                        "name": "max.mustermann@mustermail.de"
+                        "email": "max.mustermann@mustermail.de",
+                        "firstname": "Max",
+                        "lastname": "Mustermann"
                     }
                 ],
                 "groupId": 18,
@@ -101,10 +103,14 @@ Successful: HTTP Status _200 OK_
             {
                 "members": [
                     {
-                        "name": "max.mustermann@mustermail.de"
+                        "email": "max.mustermann@mustermail.de",
+                        "firstname": "Max",
+                        "lastname": "Mustermann"
                     },
                     {
-                        "name": "john.doe@mustermail.de"
+                        "email": "john.doe@mustermail.de",
+                        "firstname": "Bartosz",
+                        "lastname": "Wilkusz"
                     }
                 ],
                 "groupId": 12,
