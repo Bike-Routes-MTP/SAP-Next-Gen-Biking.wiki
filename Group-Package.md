@@ -54,7 +54,7 @@ Errors:
         "groupId": 1,
         "name": "Mannheim to Heidelberg",
         "datum": 1492173499999,
-        "startL_location": "Mannheim, N1",
+        "startLocation": "Mannheim, N1",
         "destination": "Heidelberg, Schloss",
         "description": "Different description.",
         "privateGroup": 0
