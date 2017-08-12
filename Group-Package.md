@@ -85,6 +85,44 @@ Empty.
 
 Successful: HTTP Status _200 OK_
 
+    {
+        "groups": [
+            {
+                 "members": [
+                    {
+                        "name": "max.mustermann@mustermail.de"
+                    }
+                ],
+                "groupId": 18,
+                "name": "Gruppe X",
+                "datum": "2017-04-14T10:38:19.999Z",
+                "startLocation": "Mannheim",
+                "destination": "Heidelberg",
+                "description": "Wir fahren nach Heidelberg mit dem Fahrrad.",
+                "owner": "bartosz.wilkusz@yahoo.de",
+                "privateGroup": 0
+            },
+            {
+                "members": [
+                    {
+                        "name": "max.mustermann@mustermail.de"
+                    },
+                    {
+                        "name": "john.doe@mustermail.de"
+                    }
+                ],
+                "groupId": 12,
+                "name": "Heidelberg to Mannheim",
+                "datum": "2017-04-14T10:38:19.999Z",
+                "startLocation": "Heidelberg, HBF",
+                "destination": "Mannheim, HBF",
+                "description": "Different description.",
+                "owner": "bartosz.wilkusz@yahoo.de",
+                "privateGroup": 1
+            }
+        ]
+    }
+
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
@@ -115,6 +153,7 @@ Successful: HTTP Status _200 OK_
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
+* Groups not found: HTTP Status _404 Not Found_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Delete an user from group
