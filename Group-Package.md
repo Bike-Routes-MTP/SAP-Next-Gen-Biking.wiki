@@ -76,10 +76,6 @@ Errors:
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getGroups.xsjs?email=max.mustermann@mustermail.de
 
 **HTTP method:** GET
-
-**Body content:**
-
-Empty.
    
 **Returns:**
 
@@ -163,10 +159,6 @@ Errors:
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/deleteUserFromGroup.xsjs?groupId=1&userID=john.doe@mustermail.de
 
 **HTTP method:** DELETE
-
-**Body content:**
-
-Empty.
    
 **Returns:**
 
@@ -184,10 +176,6 @@ Errors:
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/deleteGroup.xsjs?groupId=1
 
 **HTTP method:** DELETE
-
-**Body content:**
-
-Empty.
    
 **Returns:**
 
