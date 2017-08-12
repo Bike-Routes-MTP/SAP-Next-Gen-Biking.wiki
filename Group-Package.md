@@ -42,7 +42,7 @@ Errors:
 
 ### Update group info
 
-**Description:** Updates the information of an existing group. Only possible from the group owner.
+**Description:** Updates the information of an existing group. Only possible as a group owner.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/updateGroupInfo.xsjs
 
