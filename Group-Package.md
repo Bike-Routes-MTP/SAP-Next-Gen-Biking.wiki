@@ -73,7 +73,7 @@ Errors:
 
 **Description:** Get all groups a user is registered for.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getGroups.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getGroups.xsjs?email=max.mustermann@mustermail.de
 
 **HTTP method:** GET
 
