@@ -51,7 +51,7 @@ Errors:
 **Body content:**
 
      {
-        "group_id": 1
+        "group_id": 1,
         "name": "Mannheim to Heidelberg",
         "datum": 1492173499999,
         "start_location": "Mannheim, N1",
