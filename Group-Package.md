@@ -95,7 +95,7 @@ Successful: HTTP Status _200 OK_
                 "startLocation": "Mannheim",
                 "destination": "Heidelberg",
                 "description": "Wir fahren nach Heidelberg mit dem Fahrrad.",
-                "owner": "bartosz.wilkusz@yahoo.de",
+                "owner": "max.mustermann@mustermail.de",
                 "privateGroup": 0
             },
             {
@@ -113,7 +113,7 @@ Successful: HTTP Status _200 OK_
                 "startLocation": "Heidelberg, HBF",
                 "destination": "Mannheim, HBF",
                 "description": "Different description.",
-                "owner": "bartosz.wilkusz@yahoo.de",
+                "owner": "max.mustermann@mustermail.de",
                 "privateGroup": 1
             }
         ]
