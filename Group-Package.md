@@ -42,25 +42,32 @@ Errors:
 
 ### Update group info
 
-**Description:** 
+**Description:** Updates the information of an existing group. Only possible from the group owner.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/updateGroupInfo.xsjs
 
 **HTTP method:** Post
 
 **Body content:**
 
+     {
+        "group_id": 1
+        "name": "Mannheim to Heidelberg",
+        "datum": 1492173499999,
+        "start_location": "Mannheim, N1",
+        "destination": "Heidelberg, Schloss",
+        "description": "Different description.",
+        "private_group": 0
+    }
    
 **Returns:**
 
-Successful: HTTP Status _200 OK_ with body `{"code":201,"message":"User john.doe@sap.com successfully created on Hana."}`
+Successful: HTTP Status _200 OK_
 
 Errors:
 
-* Empty Body: HTTP Status _400 Bad Request_ with body `{"code":0,"message":"No JSON data in the body."}`
-* Invalid JSON: HTTP Status _400 Bad Request_ with body `{"code":400,"message":"Invalid JSON."}`
-* User exists: HTTP Status _400 Bad Request_ with body `{"code":409,"message":"User john.doe@sap.com already exists."}`
-* Internal Server Error: HTTP Status 500 Internal Server Error with body `{"code":500,"message":"Internal Server Error."}`
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Get groups
 
