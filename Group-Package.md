@@ -1,4 +1,4 @@
-The **group package** consists of 5 scripts:
+The **group package** consists of 6 scripts:
 * **Create** a group
 * **Update** group info
 * **Get** groups
