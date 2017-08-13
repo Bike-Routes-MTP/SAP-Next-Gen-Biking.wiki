@@ -27,6 +27,7 @@ Successful: HTTP Status _200 OK_
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
+* Not found: HTTP Status _404 Not Found_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Answer friend request
@@ -66,9 +67,27 @@ Errors:
 
 Successful: HTTP Status _200 OK_
 
+    {
+        "friendList": [
+            {
+                "eMail": "john.doe@mustermail.de",
+                "firstname": "John",
+                "lastname": "Doe",
+                "friendshipStatus": 1
+            },
+            {
+                "eMail": "miriam.mustermann@mustermail.de",
+                "firstname": "Miriam",
+                "lastname": "Mustermann",
+                "friendshipStatus": 1
+            }
+        ]
+    }
+
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
+
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Delete friend
