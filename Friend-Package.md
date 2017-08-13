@@ -58,7 +58,7 @@ Errors:
 
 **Description:** Get all friends of the requesting user.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getFriendList.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getFriendList.xsjs?userId=max.mustermann@mustermail.de
 
 **HTTP method:** GET
    
