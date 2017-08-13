@@ -33,15 +33,15 @@ Errors:
 
 **Description:** Accept a friendship request.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/acceptFriendship.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/acceptFriendRequest.xsjs
 
 **HTTP method:** POST
 
 **Body content:**
 
     {
-        "userId": "max.mustermann@mustermail.de",
-        "friendId": "john.doe@mustermail.de",
+        "userId": "john.doe@mustermail.de",
+        "friendId": "max.mustermann@mustermail.de",
         "status": 1
     }
     
