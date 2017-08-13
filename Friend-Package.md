@@ -31,7 +31,7 @@ Errors:
 
 ### Answerfriend request
 
-**Description:** Accept a friendship request.
+**Description:** Answer a friendship request. (Accept (1) and decline (0))
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/answerFriendRequest.xsjs
 
@@ -73,7 +73,7 @@ Errors:
 
 ### Delete friend
 
-**Description:** Get all groups a user is registered for.
+**Description:** Delete a user from friend list.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/deleteFriend.xsjs?userId=max.mustermann@mustermail.de&friendId=john.doe@mustermail.de
 
