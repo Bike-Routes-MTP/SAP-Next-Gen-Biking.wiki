@@ -1,6 +1,6 @@
 The **friend package** consists of 3 scripts:
 * **Send** friend request
-* **Accept** friend request
+* **Answer** friend request
 * **Get** friends
 * **Delete** a friend
 
@@ -29,11 +29,11 @@ Errors:
 * Bad Request: HTTP Status _400 Bad Request_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
-### Accept friend request
+### Answerfriend request
 
 **Description:** Accept a friendship request.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/acceptFriendRequest.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/answerFriendRequest.xsjs
 
 **HTTP method:** POST
 
