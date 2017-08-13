@@ -27,6 +27,7 @@ Successful: HTTP Status _200 OK_
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
+* Conflict: HTTP Status _409 Conflict_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Answer friend request
