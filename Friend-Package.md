@@ -83,50 +83,6 @@ Errors:
 
 Successful: HTTP Status _200 OK_
 
-    {
-        "groups": [
-            {
-                "members": [
-                    {
-                        "email": "max.mustermann@mustermail.de",
-                        "firstname": "Max",
-                        "lastname": "Mustermann"
-                    }
-                ],
-                "groupId": 18,
-                "name": "Gruppe X",
-                "datum": "2017-04-14T10:38:19.999Z",
-                "startLocation": "Mannheim",
-                "destination": "Heidelberg",
-                "description": "Wir fahren nach Heidelberg mit dem Fahrrad.",
-                "owner": "max.mustermann@mustermail.de",
-                "privateGroup": 0
-            },
-            {
-                "members": [
-                    {
-                        "email": "max.mustermann@mustermail.de",
-                        "firstname": "Max",
-                        "lastname": "Mustermann"
-                    },
-                    {
-                        "email": "john.doe@mustermail.de",
-                        "firstname": "Bartosz",
-                        "lastname": "Wilkusz"
-                    }
-                ],
-                "groupId": 12,
-                "name": "Heidelberg to Mannheim",
-                "datum": "2017-04-14T10:38:19.999Z",
-                "startLocation": "Heidelberg, HBF",
-                "destination": "Mannheim, HBF",
-                "description": "Different description.",
-                "owner": "max.mustermann@mustermail.de",
-                "privateGroup": 1
-            }
-        ]
-    }
-
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
