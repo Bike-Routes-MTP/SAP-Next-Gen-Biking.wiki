@@ -15,17 +15,8 @@ The **friend package** consists of 3 scripts:
 **Body content:**
 
     {
-        "name": "Mannheim to Heidelberg",
-        "datum": 1492173499999,
-        "startLocation": "Mannheim, N1",
-        "destination": "Heidelberg, Schloss",
-        "description": "We make a biking tour from Mannheim N1 to Heidelberger Castle.",
-        "owner": "max.mustermann@mustermail.de",
-        "privateGroup": 0,
-        "members": [  
-          "max.mustermann@mustermail.de",
-          "john.doe@mustermail.de"
-       ]
+        "userId": "max.mustermann@mustermail.de",
+        "friendId": "john.doe@mustermail.de"
     }
     
 **Returns:**
