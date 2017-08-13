@@ -27,7 +27,6 @@ Successful: HTTP Status _200 OK_
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
-* Not found: HTTP Status _404 Not Found_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Answer friend request
@@ -87,7 +86,7 @@ Successful: HTTP Status _200 OK_
 Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
-
+* Not found: HTTP Status _404 Not Found_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Delete friend
