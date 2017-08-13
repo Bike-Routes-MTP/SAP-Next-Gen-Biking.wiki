@@ -79,7 +79,7 @@ Successful: HTTP Status _200 OK_
                 "eMail": "miriam.mustermann@mustermail.de",
                 "firstname": "Miriam",
                 "lastname": "Mustermann",
-                "friendshipStatus": 1
+                "friendshipStatus": 0
             }
         ]
     }
