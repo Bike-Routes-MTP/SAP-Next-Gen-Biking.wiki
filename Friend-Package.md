@@ -58,7 +58,8 @@ Errors:
 
 ### Get friend list
 
-**Description:** Get all friends of the requesting user.
+**Description:** Get all friends of the requesting user. 
+Status: 0 = Requested user needs to answer; 1 = Users are friends; 2 = Pending request. The dispatcher needs to wait for an answer.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getFriendList.xsjs?userId=max.mustermann@mustermail.de
 
@@ -80,7 +81,7 @@ Successful: HTTP Status _200 OK_
                 "eMail": "miriam.mustermann@mustermail.de",
                 "firstname": "Miriam",
                 "lastname": "Mustermann",
-                "friendshipStatus": 0
+                "friendshipStatus": 2
             }
         ]
     }
