@@ -1,5 +1,6 @@
 The **friend package** consists of 3 scripts:
 * **Add** a friend
+* **Accept** a friendship
 * **Get** friends
 * **Delete** a friend
 
@@ -17,6 +18,31 @@ The **friend package** consists of 3 scripts:
     {
         "userId": "max.mustermann@mustermail.de",
         "friendId": "john.doe@mustermail.de"
+    }
+    
+**Returns:**
+
+Successful: HTTP Status _200 OK_
+
+Errors:
+
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
+
+### Accept a friendship
+
+**Description:** Accept a friendship request.
+
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/acceptFriendship.xsjs
+
+**HTTP method:** POST
+
+**Body content:**
+
+    {
+        "userId": "max.mustermann@mustermail.de",
+        "friendId": "john.doe@mustermail.de",
+        "status": 1
     }
     
 **Returns:**
