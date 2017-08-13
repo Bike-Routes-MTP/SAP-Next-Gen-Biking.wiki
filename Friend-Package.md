@@ -29,7 +29,7 @@ Errors:
 * Bad Request: HTTP Status _400 Bad Request_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
-### Answerfriend request
+### Answer friend request
 
 **Description:** Answer a friendship request. (Accept (1) and decline (0))
 
