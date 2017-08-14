@@ -1,3 +1,12 @@
+### Tasks: 
+1. Define/Rework reasonable regular expressions for the inputs.
+2. The syntax for regular expressions in Swift and JavaScript are different! At the end, both should do the same.
+3. Think about upcoming inputs and define regex for them.
+
+Help links:
+* https://stackoverflow.com/questions/39284607/swift-regex-for-password-validation <- Example
+* https://regex101.com/ <- Best Editor for build and test regex!
+
 ## [LogIn](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Resources/FirstLogInViewController.swift)
 
 Frontend (Swift):
@@ -20,9 +29,9 @@ Backend (JavaScript):
 
 Frontend (Swift):
 
-    EMail: "^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$"
-    Password: "^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$"
-    Name (firstname & lastname): "^(?=.*[a-z])[a-zA-ZäÄüÜöÖß\\s]{2,20}$"
+    EMail: ^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$
+    Password: ^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$
+    Name (firstname & lastname): ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß\\s]{2,20}$
 
 Backend (JavaScript):
 
@@ -40,3 +49,13 @@ Backend (JavaScript):
 ## [Edit Profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/EditProfileViewController.swift)
 
 Similar to **Create Profile** but without email check.
+
+## [Add Report](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/AddReportViewController.swift)
+
+Frontend (Swift):
+
+    Message: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()@\\s]{5,60}$
+
+Backend (JavaScript):
+
+    Message: ToDo
