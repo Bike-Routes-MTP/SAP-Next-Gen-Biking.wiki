@@ -35,5 +35,5 @@ Backend (JavaScript):
     -At least one number 
     -At least one special character
 
-    Name (firstname & lastname): /^([a-zA-ZäÄüÜöÖß ]){2,15}$/
+    Name (firstname & lastname): /^([a-zA-ZäÄüÜöÖß ]){2,20}$/
 
