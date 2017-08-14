@@ -37,3 +37,6 @@ Backend (JavaScript):
 
     Name (firstname & lastname): /^([a-zA-ZäÄüÜöÖß ]){2,20}$/
 
+## [Edit Profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/EditProfileViewController.swift)
+
+Similar to **Create Profile** but without email check.
