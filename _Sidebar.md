@@ -18,3 +18,5 @@
     5. [Friend Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Friend-Package)
     6. [Group Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Group-Package)
     7. [Helper Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Helper-Package)
+
+1. [RegEx](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/RegEx)
