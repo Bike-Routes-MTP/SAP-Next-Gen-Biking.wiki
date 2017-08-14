@@ -5,7 +5,7 @@
 
 Help links:
 * https://stackoverflow.com/questions/39284607/swift-regex-for-password-validation <- Example
-* https://regex101.com/ <- Best Editor for build and test regex!
+* https://regex101.com/ <- Best Editor for build and test regex in javascript! Maybe you need to find a Swift one or try and error.
 
 ## [LogIn](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Resources/FirstLogInViewController.swift)
 
