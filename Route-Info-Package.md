@@ -64,15 +64,33 @@ Errors:
 
 ### Get last month statistics
 
-**Description:** Get the user statistics (distance, calories) for the last 30/31 days.
+**Description:** Get the aggregated user statistics (distance, calories) for the last 30/31 days.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getMonthStatistics.xsjs?email=max.mustermann@mustermail.de
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getMonthStatistics.xsjs
 
-**HTTP method:** GET
+**HTTP method:** POST
    
+**Body content:**
+
+    {  
+       "routeIds": [  
+          500,
+          400,
+          350,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14
+       ]
+    }
+
 **Returns:**
 
+
 Successful: HTTP Status _200 OK_
+
 
 
 Errors:
