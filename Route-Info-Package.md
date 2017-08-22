@@ -33,7 +33,7 @@ The route info package consists of 2 scripts:
 Successful: HTTP Status _200 OK_
 
     {
-        "distance": [
+        "distance":
             {
                 "Mon Aug 21 2017": 147,
                 "Sun Aug 20 2017": 300,
@@ -42,9 +42,8 @@ Successful: HTTP Status _200 OK_
                 "Thu Aug 17 2017": 17,
                 "Wed Aug 16 2017": 16,
                 "Tue Aug 15 2017": 15
-            }
-        ],
-        "calories": [
+            },
+        "calories":
             {
                 "Mon Aug 21 2017": 6000,
                 "Sun Aug 20 2017": 3000,
@@ -54,7 +53,6 @@ Successful: HTTP Status _200 OK_
                 "Wed Aug 16 2017": 3000,
                 "Tue Aug 15 2017": 3000
             }
-        ]
     }
 
 Errors:
