@@ -5,7 +5,7 @@ The **report package** consists of 2 scripts:
 
 ### Save routes
 
-**Description:** Save one or more routes in the database.
+**Description:** Save the gps points and statistics of one or more routes in the database.
 
 **URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/saveRoute.xsjs
 
@@ -14,25 +14,40 @@ The **report package** consists of 2 scripts:
 **Body content:**
 
     {
-    	    "tracks": [
-    	    	[
-    	   	    	     {
-    	    	    	    	    "lat": 49.294847580650163,
-    	    	    	    	    "timestamp": 1492173458968,
-    	    	    	    	    "long": 8.4039543662298506
-    	    	    	    },
-    	    	    	    {
-    	    	    	    	    "lat": 49.294847580650163,
-    	    	    	    	    "timestamp": 1492173458978,
-    	    	    	    	    "long": 8.4039543662298506
-    	    	    	    }
-    	    	    ]
-    	    	]
+        "tracks": [
+            {
+                "gpsPoints": [
+                   {
+	    	        "lat": 49.294847580650163,
+	    	        "timestamp": 1492173458968,
+	    	        "long": 8.4039543662298506
+	    	       },
+	    	       {
+	    	        "lat": 49.294847580650163,
+	    	        "timestamp": 1492173458978,
+	    	        "long": 8.4039543662298506
+	    	       }
+                ],
+                "distance": 19.5,
+                "calories": 400
+            }
+        ]
     }
 
 **Returns:**
 
+Successful: HTTP Status _200 OK_
 
+    {
+        "id": [
+            257
+        ]
+    }
+
+Errors:
+
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Query routes
 
@@ -53,7 +68,7 @@ The **report package** consists of 2 scripts:
 
 **Returns:**
 
-Successful: HTTP Status _200 OK_ with body
+Successful: HTTP Status _200 OK_
 
      {
 	"100": [{
@@ -80,9 +95,7 @@ Successful: HTTP Status _200 OK_ with body
 	}]
     }
 
-Errors: 
+Errors:
 
-* Empty Body: HTTP Status _400 Bad Request_
-* Invalid JSON: HTTP Status _400 Bad Request_
-* Routes not found: HTTP Status _400 Bad Request_
-* Miscellaneous: HTTP Status _400 Bad Request_
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
