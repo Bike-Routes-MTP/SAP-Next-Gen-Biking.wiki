@@ -27,10 +27,8 @@ Successful: HTTP Status _200 OK_
 
 Errors:
 
-* Empty Body: HTTP Status _400 Bad Request_
-* Invalid JSON: HTTP Status _400 Bad Request_
-* Miscellaneous: HTTP Status _400 Bad Request_
-
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
 
 ### Query reports
 
@@ -67,6 +65,5 @@ Successful: HTTP Status _200 OK_ with body
 
 Errors: 
 
-* Miscellaneous: HTTP Status _400 Bad Request_
-
-
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
