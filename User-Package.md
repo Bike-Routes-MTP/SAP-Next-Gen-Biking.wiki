@@ -26,7 +26,7 @@ The **user package** consists of 3 scripts:
         "burgersburned": 2.3,
         "wheelrotation": 300,
         "distancemade": 33.8,
-        "co2saved": 5
+        "co2Type": "car"
     }
 
 **Returns:**
@@ -63,7 +63,7 @@ Successful: HTTP Status _200 OK_ with body
              "burgersburned": 2.3,
              "wheelrotation": 300,
              "distancemade": 33.8,
-             "co2saved": 5
+             "co2Type": "car"
           }
        ]
     }
@@ -95,7 +95,7 @@ Errors:
         "burgersburned": 2.3,
         "wheelrotation": 300,
         "distancemade": 33.8,
-        "co2saved": 5
+        "co2Type": "car"
     }
 
 Successful: HTTP Status _200 OK_
