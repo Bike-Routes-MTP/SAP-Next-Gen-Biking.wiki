@@ -122,7 +122,7 @@ Successful: HTTP Status _200 OK_
         0,
         0
     ]
-}
+    }
 
 Errors:
 
