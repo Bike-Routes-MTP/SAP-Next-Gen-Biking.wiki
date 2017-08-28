@@ -9,23 +9,21 @@ Help links:
 
 ## [LogIn](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Resources/FirstLogInViewController.swift)
 
-password: 8-25 Uppercase = 1  lower case = 1 oat least one number from 0-9
-email: normal already nach dem punkt am Ende 2-5 zeichen
-
 Frontend (Swift):
 
     EMail: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
-    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,25}$
-
-Backend (JavaScript):
-
-    EMail: /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/
     
-    Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[$@$!%*?&])[A-Za-z\d$@$!%*?&]{10,15}/
+    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,25}$
     -Minimum 8 and maximum 25 characters
     -At least one uppercase letter
     -At least one lowercase letter
     -At least one number 
+
+Backend (JavaScript):
+
+    EMail: /^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,5})+$/
+    
+    Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[$@$!%*?&])[A-Za-z\d$@$!%*?&]{8,25}/
 
 ## [Create Profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/CreateProfileController.swift)
 
