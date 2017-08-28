@@ -15,7 +15,7 @@ email: normal already nach dem punkt am Ende 2-5 zeichen
 Frontend (Swift):
 
     EMail: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
-    Password: ^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$
+    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,25}$
 
 Backend (JavaScript):
 
@@ -32,7 +32,7 @@ Backend (JavaScript):
 Frontend (Swift):
 
     EMail: ^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$
-    Password: ^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$
+    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,25}$
     Name (firstname & lastname): ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß\\s]{2,20}$
 
 Backend (JavaScript):
