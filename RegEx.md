@@ -45,8 +45,8 @@ Backend (JavaScript):
 
 Frontend (Swift):
 
-    Message: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()@\\s]{5,60}$
+    Message: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()€@\\s]{5,60}$
 
 Backend (JavaScript):
 
-    Message: ToDo
+    Message: ^(?=.*[a-z])([a-zA-ZäÄüÜöÖß0-9,.:-_;!?=()€@ ]){5,60}$
