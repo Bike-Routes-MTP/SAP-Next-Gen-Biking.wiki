@@ -12,7 +12,7 @@ Frontend (Swift):
 
 Backend (JavaScript):
 
-    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
     
     Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,50}/
 
@@ -26,11 +26,11 @@ Frontend (Swift):
 
 Backend (JavaScript):
 
-    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
   
     Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,50}/
 
-    Name (firstname & lastname): /^(?=.*[a-z])[A-Za-z\s\-]{2,20}$/
+    Name (firstname & lastname): /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\s\-]{2,20}$/
 
 ## [Edit Profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/EditProfileViewController.swift)
 
@@ -43,7 +43,7 @@ Backend (JavaScript):
 
     Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,50}/
 
-    Name (firstname & lastname): /^(?=.*[a-z])[A-Za-z\s\-]{2,20}$/
+    Name (firstname & lastname): /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\s\-]{2,20}$/
 
 ## [Add Report](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/AddReportViewController.swift)
 
@@ -53,7 +53,7 @@ Frontend (Swift):
 
 Backend (JavaScript):
 
-    Message: /^(?=.*[a-z])[A-Za-z\d\s,.:\-_;!?=()]{5,60}$/
+    Message: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,60}$/
 
 ## [Add Friend](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Friend.swift)
 
@@ -73,7 +73,7 @@ Frontend (Swift):
 
 Backend (JavaScript):
 
-    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
 
 ## [Delete Friend](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Friend.swift)
 
@@ -83,4 +83,24 @@ Frontend (Swift):
 
 Backend (JavaScript):
 
-    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/
+    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
+
+## [Create Group](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Group.swift)
+
+Frontend (Swift):
+
+    Name: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,40}$
+    Datum: 1492173499999,
+    Start Location: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
+    Destination: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
+    Description: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,200}$
+    Owner: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
+
+Backend (JavaScript):
+
+    Name: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,40}$/
+    Datum: 1492173499999,
+    Start Location: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
+    Destination: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
+    Description: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,200}$/
+    Owner: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
