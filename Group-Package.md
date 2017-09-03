@@ -40,11 +40,11 @@ Errors:
 * Bad Request: HTTP Status _400 Bad Request_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
-### Update group info
+### Update group
 
 **Description:** Updates the information of an existing group. Only possible as a group owner.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/updateGroupInfo.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/updateGroup.xsjs
 
 **HTTP method:** Post
 
