@@ -4,8 +4,8 @@ Frontend (Swift):
 
     EMail: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
 
-    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,25}$
-    -Minimum 8 and maximum 25 characters
+    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,50}$
+    -Minimum 8 and maximum 50 characters
     -At least one uppercase letter
     -At least one lowercase letter
     -At least one number 
@@ -21,7 +21,7 @@ Backend (JavaScript):
 Frontend (Swift):
 
     EMail: ^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$
-    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,25}$
+    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,50}$
     Name (firstname & lastname): ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß-\\s]{2,20}$
 
 Backend (JavaScript):
@@ -36,7 +36,7 @@ Backend (JavaScript):
 
 Frontend (Swift):
 
-    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,25}$
+    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,50}$
     Name (firstname & lastname): ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß-\\s]{2,20}$
 
 Backend (JavaScript):
@@ -54,3 +54,14 @@ Frontend (Swift):
 Backend (JavaScript):
 
     Message: /^(?=.*[a-z])[A-Za-z\d\s,.:\-_;!?=()]{5,60}$/
+
+## [Add Friend](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Friend.swift)
+
+Frontend (Swift):
+
+    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,50}$
+
+Backend (JavaScript):
+
+    Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,50}/
+
