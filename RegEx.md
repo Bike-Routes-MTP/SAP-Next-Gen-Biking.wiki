@@ -90,7 +90,7 @@ Backend (JavaScript):
 Frontend (Swift):
 
     Name: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,40}$
-    Datum: 1492173499999,
+    Datum: ^\d+$
     Start Location: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
     Destination: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
     Description: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,200}$
@@ -99,8 +99,30 @@ Frontend (Swift):
 Backend (JavaScript):
 
     Name: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,40}$/
-    Datum: 1492173499999,
+    Datum: /^\d+$/
     Start Location: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
     Destination: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
     Description: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,200}$/
+    Private Group: /^[01]$/
     Owner: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
+
+## [Update Group Info](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Group.swift)
+
+Frontend (Swift):
+
+    Group ID: ^\d+$
+    Name: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,40}$
+    Datum: ^\d+$
+    Start Location: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
+    Destination: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
+    Description: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,200}$
+
+Backend (JavaScript):
+
+    Group ID: /^\d+$/
+    Name: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,40}$/
+    Datum: /^\d+$/
+    Start Location: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
+    Destination: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
+    Description: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,200}$/
+    Private Group: /^[01]$/
