@@ -23,9 +23,9 @@ The **user package** consists of 3 scripts:
 	    "allowShare": 0,
 	    "wheelsize": 28,
 	    "weight": 73,
-        "burgersburned": 2.3,
-        "wheelrotation": 300,
-        "distancemade": 33.8,
+        "burgersburned": 0.0,
+        "wheelrotation": 0,
+        "distancemade": 0.0,
         "co2Type": "car"
     }
 
