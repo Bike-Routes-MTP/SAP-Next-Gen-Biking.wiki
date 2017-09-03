@@ -91,18 +91,18 @@ Frontend (Swift):
 
     Name: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,40}$
     Datum: ^\d+$
-    Start Location: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
-    Destination: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
-    Description: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,200}$
+    Start Location: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,50}$
+    Destination: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,50}$
+    Description: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,300}$
     Owner: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
 
 Backend (JavaScript):
 
     Name: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,40}$/
     Datum: /^\d+$/
-    Start Location: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
-    Destination: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
-    Description: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,200}$/
+    Start Location: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,50}$/
+    Destination: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,50}$/
+    Description: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,300}$/
     Private Group: /^[01]$/
     Owner: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
 
@@ -113,18 +113,18 @@ Frontend (Swift):
     Group ID: ^\d+$
     Name: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,40}$
     Datum: ^\d+$
-    Start Location: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
-    Destination: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,30}$
-    Description: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,200}$
+    Start Location: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,50}$
+    Destination: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,50}$
+    Description: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,300}$
 
 Backend (JavaScript):
 
     Group ID: /^\d+$/
     Name: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,40}$/
     Datum: /^\d+$/
-    Start Location: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
-    Destination: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,30}$/
-    Description: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,200}$/
+    Start Location: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,50}$/
+    Destination: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,50}$/
+    Description: /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\d\s,.:\-_;!?=()]{5,300}$/
     Private Group: /^[01]$/
 
 ## [Get Groups](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Group.swift)
