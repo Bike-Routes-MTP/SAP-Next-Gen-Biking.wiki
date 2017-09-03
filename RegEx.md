@@ -39,14 +39,14 @@ Backend (JavaScript):
   
     Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,50}/
 
-    Name (firstname & lastname): /^(?=.*[a-z])([a-zA-ZäÄüÜöÖß- ]){2,20}$/
+    Name (firstname & lastname): /^(?=.*[a-z])[A-Za-z\s\-]{2,20}$/
 
 ## [Add Report](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/AddReportViewController.swift)
 
 Frontend (Swift):
 
-    Message: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()€@\\s]{5,60}$
+    Message: ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß0-9,.:;!-?=()\\s]{5,60}$
 
 Backend (JavaScript):
 
-    Message: ^(?=.*[a-z])([a-zA-ZäÄüÜöÖß0-9,.:-_;!?=()€@ ]){5,60}$
+    Message: /^(?=.*[a-z])[A-Za-z\d\s,.:\-_;!?=()]{5,60}$/
