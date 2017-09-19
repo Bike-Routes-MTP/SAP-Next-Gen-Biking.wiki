@@ -20,7 +20,7 @@ Backend (JavaScript):
 
 Frontend (Swift):
 
-    EMail: ^(?=.*[A-Z])(?=.*[$@$!%*?&])(?=.*[0-9])(?=.*[a-z]).{10,15}$
+    EMail: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
     Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,50}$
     Name (firstname & lastname): ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß-\\s]{2,20}$
 
@@ -59,11 +59,11 @@ Backend (JavaScript):
 
 Frontend (Swift):
 
-    Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,50}$
+    EMail: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
 
 Backend (JavaScript):
 
-    Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,50}/
+    EMail: /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,5}))$/
 
 ## [Get Friendlist](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/Friend.swift)
 
