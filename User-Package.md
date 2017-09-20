@@ -43,7 +43,7 @@ Errors:
 
 **Description:** Reads a specific user with the help of the email address. The address is set as a parameter in the url.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/readUser.xsjs?email=john.doe@sap.com
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getUser.xsjs?email=john.doe@sap.com
 
 **HTTP method:** GET
 
