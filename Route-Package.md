@@ -53,7 +53,7 @@ Errors:
 
 **Description:** Query the database for all routes corresponding to the received _route keys_ from the request.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/queryRoutes.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getRoutes.xsjs
 
 **HTTP method:** POST
 
