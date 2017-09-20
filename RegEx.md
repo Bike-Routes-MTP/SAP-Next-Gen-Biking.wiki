@@ -22,7 +22,7 @@ Frontend (Swift):
 
     EMail: [A-Z0-9a-z.-_]+@[A-Z0-9a-z.-_]+\\.[A-Za-z]{2,5}
     Password: ^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9]).{8,50}$
-    Name (firstname & lastname): ^(?=.*[a-z])[a-zA-ZäÄüÜöÖß-\\s]{2,20}$
+    Name (firstname & lastname): [A-Z0-9a-z-\\s]{2,40}
 
 Backend (JavaScript):
 
@@ -30,7 +30,7 @@ Backend (JavaScript):
   
     Password: /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,50}/
 
-    Name (firstname & lastname): /^(?=.*[a-z])[A-Za-zäÄüÜöÖß\s\-]{2,20}$/
+    Name (firstname & lastname): /^[A-Za-z0-9\s\-]{2,20}$/
 
 ## [Edit Profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/blob/Development/src/xcode/MRNBike/EditProfileViewController.swift)
 
