@@ -34,7 +34,7 @@ Errors:
 
 **Description:** Query the database for all reports and send it back to the app.
 
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/queryReport.xsjs
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getReports.xsjs
 
 **HTTP method:** GET
 
