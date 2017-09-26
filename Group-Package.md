@@ -131,34 +131,6 @@ Errors:
 * Not found: HTTP Status _404 Not Found_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
-### Add friends to group
-
-**Description:** Adds a list of users/friends to the group.
-
-**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/addFriendsToGroup.xsjs
-
-**HTTP method:** Post
-
-**Body content:**
-
-    {
-        "groupId": 1,
-        "newMembers": [  
-          "max.mustermann@mustermail.de",
-          "john.doe@mustermail.de"
-       ]
-    }
-   
-**Returns:**
-
-Successful: HTTP Status _200 OK_
-
-Errors:
-
-* Bad Request: HTTP Status _400 Bad Request_
-* Groups not found: HTTP Status _404 Not Found_
-* Internal Server Error: HTTP Status _500 Internal Server Error_
-
 ### Delete an user from group
 
 **Description:** Given the groupId and userId as url parameters, the script deletes an user from the given group.
