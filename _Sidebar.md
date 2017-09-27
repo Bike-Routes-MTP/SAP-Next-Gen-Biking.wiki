@@ -8,9 +8,10 @@
     5. [Statistics](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Statistics)
     6. [Marks & Routes](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Marks-&-Routes)
     7. [Add A New Mark](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Add-A-New-Mark)
-    8. [Take the Tour](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Take-the-tour)
-    9. [Term conditions](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Term-conditions)
-   10. [Settings](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Settings)
+    8. [Social Interactions](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Social-Interactions)
+    9. [Take the Tour](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Take-the-tour)
+   10. [Term conditions](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Term-conditions)
+   11. [Settings](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Settings)
 
 1. [Backend](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Backend)
     1. [User Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/User-Package)
