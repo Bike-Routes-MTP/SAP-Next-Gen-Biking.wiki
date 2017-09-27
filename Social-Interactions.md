@@ -10,7 +10,6 @@
 
 
 
-
 1. You can access the Social Interaction tab from the general tab bar and will be automatically landed on the friends page.
 1. Friends will be listed in a table view.
 1. Add button will be there at the right bottom corner to add friends.
