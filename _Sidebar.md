@@ -17,7 +17,7 @@
     1. [User Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/User-Package)
     2. [Report Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Report-Package)
     3. [Route Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Route-Package)
-    4. [Route Info Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Route-Info-Package)
+    4. [Statistics Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Route-Info-Package)
     5. [Friend Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Friend-Package)
     6. [Group Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Group-Package)
     7. [Helper Package](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Helper-Package)
