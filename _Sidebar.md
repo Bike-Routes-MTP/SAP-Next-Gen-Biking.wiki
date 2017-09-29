@@ -5,7 +5,7 @@
     2. [Dashboard](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Dashboard)
     3. [Create&Edit Profile](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Create&Edit-Profile)
     4. [Tracking](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Tracking)
-    5. [Statistics](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Statistics)
+    5. [Statistics](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Statistics-Package)
     6. [Marks & Routes](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Marks-&-Routes)
     7. [Add A New Mark](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Add-A-New-Mark)
     8. [Social Interactions](https://github.com/Bike-Routes-MTP/SAP-Next-Gen-Biking/wiki/Social-Interactions)
