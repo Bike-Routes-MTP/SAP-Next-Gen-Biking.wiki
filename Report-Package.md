@@ -1,6 +1,7 @@
-The **report package** consists of 2 scripts:
+The **report package** consists of 3 scripts:
 * **Create** an report
-* **Query** reports
+* **Get** reports
+* **Delete** reports
 
 
 ### Create a report
@@ -30,7 +31,7 @@ Errors:
 * Bad Request: HTTP Status _400 Bad Request_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
-### Query reports
+### Get reports
 
 **Description:** Query the database for all reports and send it back to the app.
 
@@ -64,6 +65,23 @@ Successful: HTTP Status _200 OK_ with body
     }
 
 Errors: 
+
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
+
+### Delete a report
+
+**Description:** Given the reportId as url parameter, the script deletes a report.
+
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/deleteReport.xsjs?reportId=33
+
+**HTTP method:** DELETE
+   
+**Returns:**
+
+Successful: HTTP Status _200 OK_
+
+Errors:
 
 * Bad Request: HTTP Status _400 Bad Request_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
