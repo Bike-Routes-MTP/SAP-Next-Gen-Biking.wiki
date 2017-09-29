@@ -1,4 +1,4 @@
-The route info package consists of 1 scripts:
+The statistics package consists of 1 scripts:
 
 * **Get last 4 weeks** statistics
 
