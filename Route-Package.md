@@ -1,6 +1,7 @@
-The **report package** consists of 2 scripts:
+The **report package** consists of 3 scripts:
 * **Save** routes
 * **Query** routes
+* **Get** basic routes information
 
 
 ### Save routes
@@ -49,7 +50,7 @@ Errors:
 * Bad Request: HTTP Status _400 Bad Request_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
 
-### Query routes
+### Get routes
 
 **Description:** Query the database for all routes corresponding to the received _route keys_ from the request.
 
@@ -97,5 +98,45 @@ Successful: HTTP Status _200 OK_
 
 Errors:
 
+* Bad Request: HTTP Status _400 Bad Request_
+* Internal Server Error: HTTP Status _500 Internal Server Error_
+
+### Get basic route information
+
+**Description:** Given keys, this service returns basic route information for every key
+
+**URL:** https://h10-d03.ucc.ovgu.de/gbi-student-030/getBasicRoutesInfo.xsjs
+
+**HTTP method:** POST
+
+**Body content:**
+
+    {  
+       "routeIds": [  
+          100,
+          101
+       ]
+    }
+
+**Returns:**
+
+Successful: HTTP Status _200 OK_
+
+     {
+        "routesInfo": [
+            {
+                "id": 100,
+                "startTime": "2017-10-02T13:36:55.513Z",
+                "endTime": "2017-10-01T13:36:55.513Z"
+            },
+            {
+                "id": 101,
+                "startTime": "2017-10-04T03:40:26.015Z",
+                "endTime": "2017-10-03T03:40:26.015Z"
+            }
+        ]
+    }
+
+Errors:
 * Bad Request: HTTP Status _400 Bad Request_
 * Internal Server Error: HTTP Status _500 Internal Server Error_
